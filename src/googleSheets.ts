@@ -1,9 +1,10 @@
 // Sends RSVPs and wishes to the Google Sheet through the Apps Script web app in google-apps-script/code.gs.
-// Set VITE_GOOGLE_SCRIPT_URL (the deployment's /exec URL) in .env locally and in Vercel → Settings → Environment Variables.
+// After redeploying the script as a new deployment, replace this /exec URL.
 
 export type SheetName = 'rsvp' | 'wishes';
 
-const GOOGLE_SCRIPT_URL = (import.meta.env.VITE_GOOGLE_SCRIPT_URL as string | undefined)?.trim() ?? '';
+const GOOGLE_SCRIPT_URL =
+  'https://script.google.com/macros/s/AKfycbz59hoNgv__LHFacUDL6SoQPh6NWWJGIxz4ZxiQVXZRjlzzsIf-QYfPfkkkEt6OIriS/exec';
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: Record<string, string | number>): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {

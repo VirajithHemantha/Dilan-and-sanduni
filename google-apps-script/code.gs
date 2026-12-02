@@ -14,8 +14,8 @@
  *  4. Deploy → New deployment → type "Web app".
  *       Execute as:      Me
  *       Who has access:  Anyone
- *  5. Copy the Web app URL (ends in /exec) and set it as VITE_GOOGLE_SCRIPT_URL
- *     in the website's .env and in Vercel → Settings → Environment Variables, then redeploy the site.
+ *  5. Copy the Web app URL (ends in /exec) and paste it into GOOGLE_SCRIPT_URL in src/googleSheets.ts,
+ *     then push to GitHub so Vercel redeploys the site.
  *
  * After editing this script later, use Deploy → Manage deployments → Edit → Version: New version,
  * so the same /exec URL keeps working.
