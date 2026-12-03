@@ -16,15 +16,16 @@ export const VENUE_LINES = ['Thennekumbura', 'Kandy'] as const;
 export const MAP_URL = "https://www.google.com/maps/search/?api=1&query=Earl's+Regency+Hotel+Thennekumbura+Kandy";
 
 export const PHOTOS = {
-  intro: '/a/efae7ea4-dd3b-45a5-ac42-c431e7bfb2d3.jpeg',
-  hero: '/a/4227377c-628e-4222-8191-056add0cfc05.jpeg',
-  countdown: '/a/70f30f68-b3b0-434f-94e6-fbe34e9a0e72.jpeg',
-  couple: '/a/dcde4fe4-4b44-4549-8727-78cf491395e4.jpeg',
-  event: '/a/fcb9244a-0ba7-4a8c-be98-0d256fff4f87.jpeg',
-  bride: '/a/4b307043-8424-4188-b1c7-f69566853e3a.jpeg',
+  intro: '/b/a.jpeg',
+  hero: '/b/b.jpeg',
+  countdown: '/b/c.jpeg',
+  couple: '/b/d.jpeg',
+  event: '/b/e.jpeg',
+  bride: '/b/f.jpeg',
+  extra: '/b/g.jpeg',
 } as const;
 
-export const GALLERY = [PHOTOS.hero, PHOTOS.couple, PHOTOS.intro, PHOTOS.event, PHOTOS.countdown, PHOTOS.bride];
+export const GALLERY = [PHOTOS.hero, PHOTOS.countdown, PHOTOS.couple, PHOTOS.event, PHOTOS.bride, PHOTOS.extra];
 
 export const BACKGROUND_SONG = '/abcd.mp3';
 
