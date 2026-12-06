@@ -3,8 +3,8 @@
 export const GROOM_NAME = 'Dilan';
 export const BRIDE_NAME = 'Sanduni';
 
-export const GROOM_PARENTS = ['P L G N Rathanasena', 'R G Kanthi Gunasinghe'] as const;
-export const BRIDE_PARENTS = ['D G T Dinamithre', 'A G V K Dinamithre'] as const;
+export const GROOM_PARENTS = ['P L G Nimal Rathanasena', 'R G Kanthi Gunasinghe'] as const;
+export const BRIDE_PARENTS = ['D G T Dinamithre', 'W A G V K Dinamithre'] as const;
 
 export const WEDDING_START = new Date('2027-01-28T09:30:00+05:30');
 export const WEDDING_DATE_LONG = 'Thursday, 28th January 2027';
